@@ -1,0 +1,11 @@
+{
+    "ip": "127.0.0.1",
+    "port": 3306,
+    "userName": "root",
+    "userPassWord":"Yuan3056818080",
+    "dbName":"testdb",
+    "minSize":100,
+    "maxSize":1024,
+    "maxIdTime":5000,
+    "timeout":1000
+}
